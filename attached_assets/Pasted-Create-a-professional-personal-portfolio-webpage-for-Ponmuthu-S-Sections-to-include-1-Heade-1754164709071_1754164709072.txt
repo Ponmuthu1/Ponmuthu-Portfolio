@@ -1,0 +1,74 @@
+Create a professional personal portfolio webpage for Ponmuthu S.
+
+Sections to include:
+
+1. Header with name "Ponmuthu S" and contact info:
+- Email: 24mx222@psgtech.ac.in
+- GitHub: https://github.com/Ponmuthu1
+- LinkedIn: https://linkedin.com/in/ponmuthu-senthilkumar-338376169/
+
+2. About Me:
+Postgraduate student with hands-on experience engineering scalable, secure web and mobile applications. Proficient in Python, Java, JavaScript, R, and Firebase, with applied knowledge in full-stack systems and machine learning workflows. Focused on building robust, real-world software solutions using modern frameworks and cloud technologies.
+
+3. Skills:
+- Languages: Python, Java, JavaScript, C, C++, Kotlin, R
+- Web: React, Node.js, Flask, Express
+- Databases: MySQL, Oracle, MongoDB, SQLite
+- AI/ML: TensorFlow, Scikit-learn
+- Mobile: Android (Kotlin, Firebase)
+- Tools: Git, Docker, LaTeX, VS Code, Postman, GitHub Actions, Playwright
+
+4. Projects with links and descriptions:
+
+- Prep-Connect (MERN Social Media & Q&A Platform)  
+https://github.com/Ponmuthu1/Prep-Connect  
+A full-stack community-driven social media and Q&A platform focused on placement preparation. Features user authentication, real-time personal and anonymous chats, and a curated question repository (C & JavaScript). Designed with privacy and security in mind and intentionally built without an admin panel.
+
+- Smart-Parking  
+https://github.com/Ponmuthu1/Smart-Parking  
+An Android app for finding and booking parking spots nearby, integrated with Google Maps and Firebase Firestore. Supports UPI payments and features real-time GPS tracking and route display.
+
+- Chess  
+https://github.com/Ponmuthu1/Chess  
+A standalone chess game implementation with AI opponent and multiplayer features. Focused on game logic and UI/UX design for seamless gameplay.
+
+- Online_chess  
+https://github.com/Ponmuthu1/Online_chess  
+An online multiplayer chess platform supporting live matches over the network, including real-time move synchronization and chat.
+
+- CRM  
+https://github.com/Ponmuthu1/CRM  
+A simple Customer Relationship Management system supporting lead, customer, and order management. Built to help small businesses streamline operations.
+
+- 3-body  
+https://github.com/Ponmuthu1/3-body  
+A physics simulation visualizing the 3-body problem — modeling gravitational interactions between Earth and two suns.  
+Demo: https://ponmuthu1.github.io/3-body/
+
+- ESP32 Voice Assistant  
+ESP32 + Local AI + Optional Cloud  
+Custom wake-word-enabled assistant (e.g., “Hey X”) running offline tasks like temperature/humidity sensing, AC control, and time queries. Automatically switches to server-based AI processing if the keyword “AI” is spoken.
+
+- Solar Energy Prediction with ESP32  
+ESP32 + Photovoltaic sensors (light, temp, current)  
+IoT device that captures real-time environmental data and predicts solar energy output using simple regression/ML modeling. Helps estimate future power generation for smart grid planning.
+
+- F1 Race Prediction Model  
+Jupyter Notebook (Python)  
+Developed a prediction pipeline using historical race statistics to forecast Formula-1 results. First API request trains and stores results in a DB; subsequent executions skip the API call and pull from the DB to optimize cost.
+
+5. Certificates:
+
+- Docker Foundations Professional Certificate, LinkedIn Learning  
+Applied Docker in 3+ personal projects to containerize backend systems.
+
+- Career Essentials in Generative AI, Microsoft and LinkedIn  
+Gained practical exposure to prompt engineering and responsible AI development.
+
+- Womanium Global Quantum Program Scholar (Jul 2023)  
+Awarded full scholarship by Womanium Foundation, Washington, D.C.  
+Covered quantum algorithms (Shor’s, Grover’s), quantum key distribution (QKD), and optimization problems.  
+Hands-on experience with Qiskit and Cirq; explored superconducting and silicon-based qubit systems.
+
+6. Design notes:
+Make the design simple, mobile responsive, easy to navigate, with clear headings and a clean sans-serif font. Use subtle colors and consistent spacing for a professional look.
